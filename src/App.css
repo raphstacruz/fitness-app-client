@@ -1,0 +1,42 @@
+body {
+  background-color: #7C8483;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Default: no left margin on mobile/tablet */
+.app-content {
+  padding-top: 0;
+}
+
+/* On lg and up, push content to the right by sidebar width */
+@media (min-width: 992px) {
+  .app-content {
+    margin-left: 240px; /* <-- match the width used by the sidebar */
+  }
+}
+
+/* Optional: ensure the offcanvas toggler icon is visible even without a navbar */
+.navbar-toggler {
+  border: 1px solid rgba(0,0,0,.15);
+}
+.navbar-toggler .navbar-toggler-icon {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-image: var(--bs-navbar-toggler-icon-bg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+}
+
+/* Sidebar button hover styles */
+.sidebar-nav .nav-link {
+  color: #495057;
+}
+
+.sidebar-nav .nav-link:hover {
+  background-color: #a1c7ffbe;
+}
+
+
